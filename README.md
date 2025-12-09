@@ -36,25 +36,6 @@ of cutting-edge AI technology and user-friendly blockchain solutions.
 
 ## Asset Gallery
 
-### Character Views
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="design-source/mochi-front-view.psd" width="200" alt="Front View"/><br/>
-      <b>Front View</b>
-    </td>
-    <td align="center">
-      <img src="design-source/mochi-back-view.psd" width="200" alt="Back View"/><br/>
-      <b>Back View</b>
-    </td>
-    <td align="center">
-      <img src="design-source/mochi-side-view.psd" width="200" alt="Side View"/><br/>
-      <b>Side View</b>
-    </td>
-  </tr>
-</table>
-
 ### Rendered Assets
 
 <table>
